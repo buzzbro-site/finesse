@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">DTF ink bottles illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3567"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient>
+<g id="bottle"><rect x="14" y="0" width="28" height="18" rx="3" fill="url(#b)"/><path d="M10 18 h36 l8 16 v130 a8 8 0 0 1 -8 8 h-36 a8 8 0 0 1 -8 -8 v-130 z" fill="url(#b)"/><rect x="8" y="70" width="40" height="56" rx="4" stroke-opacity=".7"/></g></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="240" cy="276" rx="190" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<use href="#bottle" x="72" y="96"/><use href="#bottle" x="142" y="96"/><use href="#bottle" x="212" y="96"/><use href="#bottle" x="282" y="96"/><use href="#bottle" x="352" y="96"/>
+<circle cx="100" cy="194" r="12" fill="#c9a45c" fill-opacity=".2"/>
+<circle cx="170" cy="194" r="12" fill="#c9a45c" fill-opacity=".4"/>
+<circle cx="240" cy="194" r="12" fill="#c9a45c" fill-opacity=".6"/>
+<circle cx="310" cy="194" r="12" fill="#c9a45c" fill-opacity=".85"/>
+<circle cx="380" cy="194" r="12" fill="#ffffff" fill-opacity=".9"/>
+</g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">Galvo laser marking machine illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3567"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2b3" stop-opacity=".45"/><stop offset="1" stop-color="#f3e2b3" stop-opacity="0"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="220" cy="290" rx="170" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<path d="M76 250 H344 L362 280 H58 Z" fill="url(#b)"/>
+<rect x="94" y="44" width="22" height="210" rx="4" fill="url(#b)"/>
+<path d="M99 70 V230" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<rect x="116" y="86" width="150" height="54" rx="8" fill="url(#b)"/>
+<rect x="190" y="140" width="40" height="22" rx="4" fill="url(#b)"/>
+<ellipse cx="210" cy="164" rx="22" ry="5" fill="#c9a45c" fill-opacity=".3"/>
+<path d="M200 168 L156 248 H264 L220 168 Z" fill="url(#beam)" stroke="none"/>
+<path d="M200 168 L162 246 M220 168 L258 246" stroke-dasharray="3 6" stroke-opacity=".7"/>
+<rect x="146" y="238" width="128" height="12" rx="2" fill="#c9a45c" fill-opacity=".3"/>
+<path d="M162 244 h22 M190 244 h10 M206 244 h30 M242 244 h16" stroke="#f3e2b3" stroke-width="2.5"/>
+<path d="M136 104 h60 M136 118 h40" stroke-opacity=".5"/>
+<rect x="360" y="160" width="74" height="90" rx="6" fill="url(#b)"/>
+<rect x="372" y="174" width="50" height="30" rx="3"/><circle cx="384" cy="222" r="4"/><circle cx="398" cy="222" r="4"/><circle cx="412" cy="222" r="4"/>
+<path d="M266 112 C320 112 340 140 360 180" stroke-opacity=".4"/>
+</g></svg>

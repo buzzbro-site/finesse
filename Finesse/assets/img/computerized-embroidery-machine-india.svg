@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">Multi-head computerized embroidery machine illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3567"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient>
+<g id="head"><path d="M0 0 h56 v64 h-14 v18 h-28 v-18 h-14 z" fill="url(#b)"/><path d="M28 82 v12" stroke="#f3e2b3" stroke-width="2.5"/><path d="M6 -16 l6 -16 l6 16 z M22 -16 l6 -16 l6 16 z M38 -16 l6 -16 l6 16 z" fill="#c9a45c" fill-opacity=".45"/><path d="M8 16 h40 M8 26 h40" stroke-opacity=".45"/><rect x="-6" y="98" width="68" height="36" rx="8" fill="#f3e2b3" fill-opacity=".07"/><circle cx="28" cy="116" r="10" stroke-dasharray="3 3"/></g></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="240" cy="294" rx="215" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<rect x="34" y="94" width="412" height="26" rx="6" fill="url(#b)"/>
+<use href="#head" x="62" y="120"/>
+<use href="#head" x="162" y="120"/>
+<use href="#head" x="262" y="120"/>
+<use href="#head" x="362" y="120"/>
+<path d="M30 260 H450" stroke-width="3"/>
+<path d="M50 260 v26 M430 260 v26 M36 286h28M416 286h28"/>
+<path d="M44 106 h10 M426 106 h10" stroke-opacity=".6"/>
+</g></svg>

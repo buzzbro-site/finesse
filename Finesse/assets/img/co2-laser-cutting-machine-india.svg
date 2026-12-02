@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">CO2 laser cutting machine illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3567"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="240" cy="292" rx="200" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<rect x="54" y="150" width="372" height="96" rx="8" fill="url(#b)"/>
+<path d="M54 150 L84 84 H396 L426 150" fill="url(#b)"/>
+<path d="M104 96 H376 L398 144 H82 Z" fill="#f3e2b3" fill-opacity=".05" stroke-opacity=".6"/>
+<path d="M110 118 H370" stroke-opacity=".5"/>
+<rect x="226" y="108" width="26" height="18" rx="3" fill="url(#b)"/>
+<path d="M239 126 V140" stroke="#f3e2b3" stroke-width="2.5"/>
+<circle cx="239" cy="141" r="4" fill="#f3e2b3" stroke="none"/>
+<path d="M150 140 C175 128 205 132 239 141 C270 150 300 132 330 138" stroke-dasharray="5 5" stroke-opacity=".8"/>
+<rect x="378" y="168" width="34" height="46" rx="4"/><circle cx="395" cy="226" r="5"/>
+<path d="M78 172 H354 M78 192 H354 M78 212 H354" stroke-opacity=".25"/>
+<path d="M90 246 v38 M390 246 v38 M74 284h32M374 284h32"/>
+</g></svg>

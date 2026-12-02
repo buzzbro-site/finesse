@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">DTF printer illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3567"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="240" cy="290" rx="190" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<path d="M90 196 L84 284 M390 196 L396 284 M70 284h40M370 284h40M92 250h296" />
+<rect x="62" y="112" width="356" height="86" rx="10" fill="url(#b)"/>
+<path d="M78 112 C78 92 92 82 112 82 H368 C388 82 402 92 402 112" fill="url(#b)"/>
+<path d="M110 96 H330" stroke-opacity=".5"/>
+<rect x="356" y="124" width="46" height="30" rx="4"/>
+<circle cx="368" cy="168" r="4"/><circle cx="382" cy="168" r="4"/>
+<rect x="84" y="128" width="12" height="26" rx="2" fill="#c9a45c" fill-opacity=".25"/><rect x="102" y="128" width="12" height="26" rx="2" fill="#c9a45c" fill-opacity=".45"/><rect x="120" y="128" width="12" height="26" rx="2" fill="#c9a45c" fill-opacity=".65"/><rect x="138" y="128" width="12" height="26" rx="2" fill="#c9a45c" fill-opacity=".85"/><rect x="156" y="128" width="12" height="26" rx="2" fill="#f3e2b3"/>
+<path d="M186 140 H340" stroke-dasharray="4 6" stroke-opacity=".6"/>
+<rect x="232" y="132" width="34" height="18" rx="3" fill="#c9a45c" fill-opacity=".3"/>
+<path d="M104 198 H376 L398 252 H82 Z" fill="#f3e2b3" fill-opacity=".08"/>
+<circle cx="214" cy="224" r="14" fill="#c9a45c" fill-opacity=".35"/>
+<path d="M246 236 l14 -24 l14 24 z" fill="#c9a45c" fill-opacity=".55"/>
+<path d="M288 214 h40 M288 226 h28 M288 238 h36" stroke-opacity=".7"/>
+</g></svg>

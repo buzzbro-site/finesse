@@ -1,0 +1,115 @@
+<section class="page-hero page-hero--product">
+  <div class="container page-hero-grid">
+    <div class="page-hero-text">
+      {{breadcrumb}}
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{h1}}</h1>
+      <p class="lead">{{short}}</p>
+      <div class="btn-row">
+        <a class="btn btn--gold" href="#enquiry">Enquire About {{name}} <svg aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"></use></svg></a>
+        <a class="btn btn--ghost" href="/contact/">Talk to Our Experts</a>
+      </div>
+      {{partner_badge}}
+    </div>
+    <figure class="page-hero-media">
+      <img src="/assets/img/{{image}}" alt="{{alt}}" width="480" height="320" fetchpriority="high">
+      <figcaption class="media-note">Illustration. Product photography to be added.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="container product-layout">
+  <div class="product-main">
+    <nav class="toc" aria-label="On this page">
+      <a href="#introduction">Introduction</a>
+      <a href="#features">Key features</a>
+      <a href="#applications">Applications</a>
+      <a href="#specifications">Specifications</a>
+      <a href="#models">{{models_label}}</a>
+      <a href="#support">{{support_label}}</a>
+    </nav>
+
+    <section id="introduction" class="product-section" data-reveal>
+      <p class="eyebrow">Product introduction</p>
+      <h2>{{name}} from FINESSE</h2>
+      {{intro}}
+      {{partner_note}}
+    </section>
+
+    <section id="features" class="product-section" data-reveal>
+      <p class="eyebrow">Key features</p>
+      <h2>Why choose {{name_lower}} from FINESSE</h2>
+      <div class="feature-grid">
+{{features}}
+      </div>
+    </section>
+
+    <section id="applications" class="product-section" data-reveal>
+      <p class="eyebrow">Applications</p>
+      <h2>Applications of {{name_lower}}</h2>
+      <ul class="chip-list">
+{{applications}}
+      </ul>
+    </section>
+
+    <section id="specifications" class="product-section" data-reveal>
+      <p class="eyebrow">Technical specifications</p>
+      <h2>{{name}} technical specifications</h2>
+{{specs}}
+    </section>
+
+    <section id="models" class="product-section" data-reveal>
+      <p class="eyebrow">{{models_label}}</p>
+      <h2>{{models_heading}}</h2>
+{{models}}
+    </section>
+
+    <section id="support" class="product-section" data-reveal>
+      <p class="eyebrow">{{support_label}}</p>
+      <h2>{{support_heading}}</h2>
+{{support}}
+    </section>
+  </div>
+
+  <aside class="product-aside" aria-label="Quick enquiry">
+    <div class="aside-card">
+      <p class="aside-title">Interested in {{name_lower}}?</p>
+      <p>Tell us about your application and our team will suggest suitable options and share a quotation.</p>
+      <a class="btn btn--gold btn--block" href="#enquiry">Request a Quote</a>
+      <a class="btn btn--outline btn--block" href="/contact/">Contact Our Team</a>
+      <ul class="aside-list">
+{{aside_points}}
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section id="enquiry" class="section section--warm enquiry-section">
+  <div class="container enquiry-grid">
+    <div class="enquiry-intro" data-reveal>
+      <p class="eyebrow">Product enquiry</p>
+      <h2>Enquire about {{name_lower}}</h2>
+      <p class="lead">Share your requirement and the FINESSE team will help you find suitable equipment, consumables and support.</p>
+      <ul class="check-list">
+        <li>Guidance on models and configurations</li>
+        <li>Verified manufacturer specifications on request</li>
+        <li>Quotation for machinery and consumables</li>
+      </ul>
+    </div>
+    <div class="enquiry-panel" data-reveal>
+{{enquiry_form}}
+    </div>
+  </div>
+</section>
+
+<section class="section related-section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Explore more</p>
+      <h2>Related machinery and supplies</h2>
+    </div>
+    <div class="grid-cards grid-cards--3">
+{{related}}
+    </div>
+  </div>
+</section>

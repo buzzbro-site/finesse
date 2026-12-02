@@ -1,0 +1,47 @@
+<form class="form" action="{{form_endpoint}}" method="post" data-enquiry novalidate>
+  <input type="hidden" name="page" value="{{form_page}}">
+  <div class="visually-hidden" aria-hidden="true">
+    <label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <div class="form-row">
+    <div class="field">
+      <label for="{{fid}}-name">Full name <span aria-hidden="true">*</span></label>
+      <input id="{{fid}}-name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="{{fid}}-company">Company / business</label>
+      <input id="{{fid}}-company" name="company" type="text" autocomplete="organization">
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="field">
+      <label for="{{fid}}-phone">Phone number <span aria-hidden="true">*</span></label>
+      <input id="{{fid}}-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+    </div>
+    <div class="field">
+      <label for="{{fid}}-email">Email address</label>
+      <input id="{{fid}}-email" name="email" type="email" autocomplete="email">
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="field">
+      <label for="{{fid}}-interest">I am interested in <span aria-hidden="true">*</span></label>
+      <select id="{{fid}}-interest" name="interest" required>
+{{product_options}}
+      </select>
+    </div>
+    <div class="field">
+      <label for="{{fid}}-city">City / state</label>
+      <input id="{{fid}}-city" name="city" type="text" autocomplete="address-level2">
+    </div>
+  </div>
+  <div class="field">
+    <label for="{{fid}}-message">Your requirement</label>
+    <textarea id="{{fid}}-message" name="message" rows="4" placeholder="Tell us about your application, materials and expected production volume."></textarea>
+  </div>
+  <p class="form-note">By submitting this form you agree to be contacted by FINESSE about your enquiry. Read our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+  <div class="form-actions">
+    <button class="btn btn--gold" type="submit">{{form_button}} <svg aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"></use></svg></button>
+  </div>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>

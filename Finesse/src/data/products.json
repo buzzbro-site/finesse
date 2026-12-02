@@ -1,0 +1,281 @@
+{
+  "_note": "Add verified data only. 'specs' takes [label, value] pairs and 'models' takes [model name, short description] pairs copied from official manufacturer datasheets. Leave them empty until verified: the page then shows a 'request datasheet' notice instead.",
+  "machinery": [
+    {
+      "slug": "dtf-printers",
+      "name": "DTF Printers",
+      "group": "Printing",
+      "h1": "DTF Printer Supplier in India",
+      "title": "DTF Printer Supplier in India | DTF Printing Machine | FINESSE",
+      "description": "FINESSE supplies AUDLEY DTF printing machines in India with DTF film, ink and powder, installation support for eligible machines and after-sales support.",
+      "image": "dtf-printer-supplier-india.svg",
+      "alt": "Illustration of a DTF printing machine supplied by FINESSE, printing a design onto transfer film",
+      "partner": "AUDLEY",
+      "short": "Advanced Direct-to-Film printing solutions for vibrant, detailed and efficient garment printing applications.",
+      "intro": [
+        "DTF (Direct-to-Film) printing has become one of the most versatile ways to decorate garments and textiles. Designs are printed onto a special PET film, coated with hot-melt adhesive powder, cured and then heat-pressed onto fabric, producing vibrant and detailed transfers.",
+        "FINESSE supplies DTF printing machines from AUDLEY, an international printing technology brand, to garment manufacturers, print shops and entrepreneurs in India. Each DTF printer we supply is backed by installation support for eligible purchases, after-sales assistance and access to <a href=\"/finesse-supplies/\">DTF film, ink and powder from FINESSE SUPPLIES</a>."
+      ],
+      "features": [
+        ["Direct-to-Film process", "Print onto PET film and transfer the design to fabric with a heat press, with no screens to prepare for each design."],
+        ["Works across many fabrics", "Suitable for a wide range of fabrics such as cotton, polyester and blends, depending on the film, ink and powder used."],
+        ["Full-colour detail", "Colour inks printed over a white ink base allow vivid, detailed designs on both light and dark garments."],
+        ["From single pieces to batches", "Print one-off custom pieces and repeat orders from the same digital workflow."],
+        ["Consumables from one brand", "Source DTF film, DTF ink and DTF powder through FINESSE SUPPLIES alongside your machine."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["T-shirts and casual wear", "Hoodies and sweatshirts", "Sportswear and team uniforms", "Corporate and promotional apparel", "Tote bags and fabric accessories", "Custom and on-demand merchandise"],
+      "specs": [],
+      "models": [],
+      "related": ["dtf-film", "dtf-ink", "dtf-powder", "uv-flatbed-printers"]
+    },
+    {
+      "slug": "uv-flatbed-printers",
+      "name": "UV Flatbed Printers",
+      "group": "Printing",
+      "h1": "UV Flatbed Printer Supplier in India",
+      "title": "UV Printer Supplier in India | UV Flatbed Printers | FINESSE",
+      "description": "AUDLEY UV flatbed printing machines from FINESSE for custom printing on compatible rigid and flat materials, with installation and after-sales support.",
+      "image": "uv-flatbed-printer-supplier-india.svg",
+      "alt": "Illustration of a UV flatbed printing machine with print head gantry over a flat printing bed",
+      "partner": "AUDLEY",
+      "short": "Versatile printing solutions for custom printing on compatible rigid and flat materials.",
+      "intro": [
+        "UV flatbed printing uses UV-curable inks that are cured by UV light as they are printed. This lets businesses print directly onto compatible rigid and flat materials, from acrylic and wood to metal, glass and plastic panels.",
+        "FINESSE supplies UV flatbed printing machines from AUDLEY to signage companies, advertising agencies, promotional product businesses and custom printing studios in India, with installation support for eligible purchases and dependable after-sales support."
+      ],
+      "features": [
+        ["Direct printing on rigid media", "Print straight onto flat, compatible substrates without transfer papers or films."],
+        ["UV curing during printing", "Inks are cured by UV light as they are laid down, so printed items can move quickly to finishing."],
+        ["Broad material range", "Suitable for compatible materials such as acrylic, wood, MDF, metal, glass, PVC and ABS. We recommend a test print for each new material."],
+        ["Personalisation and short runs", "Produce one-off personalised pieces or small batches directly from digital artwork."],
+        ["Model-specific capabilities", "Print area, ink configuration and media height vary by model. Our team shares verified specifications for each model on request."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["Signage and nameplates", "Acrylic displays and awards", "Phone cases and accessories", "Promotional gifts and corporate merchandise", "Packaging prototypes", "Decor panels and tiles"],
+      "specs": [],
+      "models": [],
+      "related": ["dtf-printers", "flatbed-cutting-plotters", "laser-engraving-machines"]
+    },
+    {
+      "slug": "laser-cutting-machines",
+      "name": "Laser Cutting Machines",
+      "group": "Laser",
+      "h1": "Laser Cutting Machine Supplier in India",
+      "title": "CO2 Laser Cutting Machine Supplier in India | FINESSE",
+      "description": "CO2 laser cutting machines from FINESSE for garment, footwear, signage and industrial applications, backed by decades of hands-on laser cutting experience.",
+      "image": "co2-laser-cutting-machine-india.svg",
+      "alt": "Illustration of a CO2 laser cutting machine with laser head cutting a pattern on the work bed",
+      "partner": "",
+      "short": "Precision CO2 laser cutting solutions for garment, footwear, signage and industrial applications.",
+      "intro": [
+        "CO2 laser cutting machines use a focused laser beam to cut compatible non-metallic materials with clean, precise edges and no physical tool contact. They are widely used in garment, footwear, signage and industrial production where accuracy and repeatability matter.",
+        "FINESSE has worked with laser cutting technology since 1984, first through laser cutting job work for garment and footwear manufacturers and, since 2008, as an importer and supplier of CO2 laser cutting and engraving machines. That hands-on experience shapes how we help customers choose, install and run their machines."
+      ],
+      "features": [
+        ["Non-contact cutting", "The laser beam cuts without blades touching the material, which helps with delicate and flexible materials."],
+        ["Precise, repeatable patterns", "Cut the same shape consistently from digital design files, piece after piece."],
+        ["Sealed edges on many synthetics", "Laser cutting can seal the edges of many synthetic fabrics, helping reduce fraying."],
+        ["Versatile non-metal materials", "Suitable for compatible materials such as fabric, leather, acrylic, wood, MDF, paper and foam."],
+        ["Guidance from experience", "Advice from a team that has run laser cutting job work for garment and footwear manufacturers."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["Garment pattern and panel cutting", "Footwear component cutting", "Signage and acrylic lettering", "Applique and patch cutting", "Packaging and paper craft", "Industrial material processing"],
+      "specs": [],
+      "models": [],
+      "related": ["laser-engraving-machines", "galvo-laser-marking-machines", "computerized-embroidery-machines"]
+    },
+    {
+      "slug": "laser-engraving-machines",
+      "name": "Laser Engraving Machines",
+      "group": "Laser",
+      "h1": "Laser Engraving Machine Supplier in India",
+      "title": "Laser Engraving Machine Supplier in India | FINESSE",
+      "description": "CO2 laser engraving machines from FINESSE for detailed marking, personalisation and industrial work, with installation and after-sales support.",
+      "image": "laser-engraving-machine-india.svg",
+      "alt": "Illustration of a laser engraving machine with an open lid engraving a pattern on a block",
+      "partner": "",
+      "short": "Reliable laser engraving solutions for detailed marking, customisation and industrial applications.",
+      "intro": [
+        "Laser engraving machines use a controlled laser beam to engrave text, logos, patterns and images into the surface of compatible materials. The result is a permanent, detailed mark suited to customisation, branding and decorative work.",
+        "FINESSE has imported and supplied CO2 laser engraving machines since 2008 for businesses in gifting, signage, promotional products and industrial applications, backed by decades of hands-on laser experience."
+      ],
+      "features": [
+        ["Permanent, detailed marks", "Engrave fine text, logos and artwork that become part of the material surface."],
+        ["Personalisation made practical", "Engrave one-off personalised items or repeat batches directly from digital files."],
+        ["Engrave and cut", "Many CO2 laser machines can both engrave and cut, depending on the model and material."],
+        ["Wide material choice", "Suitable for compatible materials such as wood, acrylic, leather, paper, fabric and glass. Results vary by material."],
+        ["Help choosing the right machine", "Our team helps match bed size and configuration to your products and volumes."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["Personalised gifts and awards", "Wooden and acrylic signage", "Leather goods branding", "Promotional products", "Decorative panels and crafts", "Product labelling"],
+      "specs": [],
+      "models": [],
+      "related": ["laser-cutting-machines", "galvo-laser-marking-machines", "uv-flatbed-printers"]
+    },
+    {
+      "slug": "galvo-laser-marking-machines",
+      "name": "Galvo Laser Machines",
+      "group": "Laser",
+      "h1": "Galvo Laser Marking Machine Supplier in India",
+      "title": "Galvo Laser Marking Machine Supplier in India | FINESSE",
+      "description": "FINESSE supplies C.K. LASER Galvo laser marking machines in India for fast, detailed marking of logos, text, serial numbers and codes on compatible materials.",
+      "image": "galvo-laser-marking-machine-india.svg",
+      "alt": "Illustration of a Galvo laser marking machine with marking head on a column above a work plate",
+      "partner": "C.K. LASER",
+      "short": "Advanced laser marking solutions supplied through trusted technology partners.",
+      "intro": [
+        "Galvo laser marking machines use high-speed galvanometer mirrors to steer the laser beam across the marking area. This makes them well suited to fast, detailed marking of text, logos, serial numbers and codes.",
+        "FINESSE supplies Galvo laser marking machines from C.K. LASER, bringing international laser marking technology to manufacturers, engraving studios and promotional product businesses in India."
+      ],
+      "features": [
+        ["High-speed Galvo scanning", "Mirror-based beam steering marks the design rapidly without moving the workpiece."],
+        ["Fine detail", "Suited to small text, logos, serial numbers, barcodes and QR codes."],
+        ["Permanent marking without inks", "The laser marks the material surface directly, with no labels or inks to wear off."],
+        ["Material compatibility by model", "Compatible materials depend on the laser source and configuration of the selected model. Ask us about your material."],
+        ["Branding and traceability", "Add identification, branding and batch information to products and components."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["Serial numbers and part identification", "Logos and product branding", "Barcodes and QR codes", "Jewellery and accessories marking", "Promotional products", "Industrial component marking"],
+      "specs": [],
+      "models": [],
+      "related": ["laser-engraving-machines", "laser-cutting-machines", "uv-flatbed-printers"]
+    },
+    {
+      "slug": "flatbed-cutting-plotters",
+      "name": "Flatbed Cutting Plotters",
+      "group": "Printing",
+      "h1": "Flatbed Cutting Plotter Supplier in India",
+      "title": "Flatbed Cutting Plotter Supplier in India | FINESSE",
+      "description": "Flatbed cutting plotters from FINESSE for efficient cutting in printing, signage and material-processing work, with installation and after-sales support.",
+      "image": "flatbed-cutting-plotter-india.svg",
+      "alt": "Illustration of a flatbed cutting plotter with a cutting head moving across sheet material",
+      "partner": "",
+      "short": "Efficient cutting solutions for a variety of printing, signage and material-processing applications.",
+      "intro": [
+        "Flatbed cutting plotters use computer-controlled cutting tools to cut shapes and contours from sheet materials laid flat on the bed. They are a practical companion to print production, helping businesses finish printed graphics, stickers, labels and display materials accurately.",
+        "FINESSE supplies flatbed cutting plotters for print service providers, signage companies and material-processing businesses that need consistent cutting alongside their <a href=\"/machinery/uv-flatbed-printers/\">UV</a> and <a href=\"/machinery/dtf-printers/\">DTF printing</a> equipment."
+      ],
+      "features": [
+        ["Flatbed material handling", "Materials lie flat on the bed for stable, accurate cutting."],
+        ["Cutting for print finishing", "Cut around printed graphics for stickers, labels and display pieces. Contour registration depends on the model."],
+        ["Digital workflow", "Cut shapes directly from design files for repeatable results."],
+        ["Multiple materials", "Suitable for compatible sheet materials such as vinyl, paper, card and sticker media, depending on tooling."],
+        ["Completes your print setup", "Pairs naturally with printing machinery for an end-to-end production workflow."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["Sticker and label cutting", "Vinyl graphics and lettering", "Signage and display components", "Packaging samples", "Paper and card products", "Printed graphics finishing"],
+      "specs": [],
+      "models": [],
+      "related": ["uv-flatbed-printers", "dtf-printers", "laser-cutting-machines"]
+    },
+    {
+      "slug": "computerized-embroidery-machines",
+      "name": "Computerized Embroidery Machines",
+      "group": "Embroidery",
+      "h1": "Computerized Embroidery Machine Supplier in India",
+      "title": "Computerized Embroidery Machine Supplier in India | FINESSE",
+      "description": "Computerized embroidery machines supplied by FINESSE since 2008 for precise, consistent stitching, backed by hands-on embroidery experience since 1984.",
+      "image": "computerized-embroidery-machine-india.svg",
+      "alt": "Illustration of a multi-head computerized embroidery machine with thread cones and embroidery hoops",
+      "partner": "",
+      "short": "Advanced embroidery machinery designed for precision, productivity and consistent stitching performance.",
+      "intro": [
+        "Computerized embroidery machines stitch designs automatically from digital embroidery files, delivering consistent, repeatable results across logos, monograms and decorative patterns. Configurations range from single-head machines for smaller studios to multi-head machines for production environments, depending on available models.",
+        "Embroidery is where the FINESSE story began. Since 1984 we have worked with computerized embroidery machines, first through job work for garment manufacturers and, since 2008, by importing and supplying embroidery machinery under the FINESSE brand."
+      ],
+      "features": [
+        ["Digital design to stitch", "Run embroidery designs straight from digital files, with no manual pattern transfer."],
+        ["Consistent stitching", "Automated stitching repeats the same design accurately across every piece."],
+        ["Automatic colour changes", "Multi-needle configurations can switch thread colours automatically, depending on the model."],
+        ["Single and multi-head options", "Choose a configuration that matches your production volume, subject to available models."],
+        ["Four decades of embroidery know-how", "Guidance from a team that began with embroidery job work in 1984."],
+        ["Installation and support", "Installation support for eligible machinery, a one-year machine warranty and ongoing after-sales assistance."]
+      ],
+      "applications": ["Garment and uniform logos", "Caps and headwear", "Corporate and school wear", "Patches and badges", "Home textiles and furnishings", "Fashion and bridal embellishment"],
+      "specs": [],
+      "models": [],
+      "related": ["dtf-printers", "laser-cutting-machines", "dtf-film"]
+    }
+  ],
+  "supplies": [
+    {
+      "slug": "dtf-film",
+      "name": "DTF Film",
+      "group": "Supplies",
+      "h1": "DTF Film Supplier in India",
+      "title": "DTF Film Supplier in India | FINESSE SUPPLIES",
+      "description": "Buy DTF film in India from FINESSE SUPPLIES. Carefully sourced DTF transfer film to support consistent printing performance and efficient production.",
+      "image": "dtf-film-supplier-india.svg",
+      "alt": "Illustration of a roll of DTF transfer film from FINESSE SUPPLIES",
+      "partner": "",
+      "short": "Transfer film for DTF printing, sourced from trusted suppliers to support clean, consistent transfers.",
+      "intro": [
+        "DTF film is the PET carrier onto which DTF designs are printed before being powdered, cured and heat-pressed onto fabric. The right film plays an important part in print quality, powder adhesion and how cleanly the transfer releases.",
+        "FINESSE SUPPLIES provides DTF film sourced from trusted suppliers, so <a href=\"/machinery/dtf-printers/\">DTF printer</a> owners can access machinery and consumables from one brand. Contact our team for available formats, sizes and current pricing."
+      ],
+      "features": [
+        ["Carefully sourced", "DTF film sourced from trusted suppliers to support consistent production."],
+        ["Part of a complete workflow", "Use alongside DTF ink and DTF powder from FINESSE SUPPLIES."],
+        ["Sizes on enquiry", "Our team shares the formats and sizes currently available."],
+        ["Practical guidance", "Advice on using film, ink and powder together in your DTF process."]
+      ],
+      "applications": ["DTF garment transfers", "Custom T-shirt printing", "Promotional apparel", "Short-run and on-demand printing"],
+      "specs": [],
+      "models": [],
+      "related": ["dtf-ink", "dtf-powder", "dtf-printers"]
+    },
+    {
+      "slug": "dtf-ink",
+      "name": "DTF Ink",
+      "group": "Supplies",
+      "h1": "DTF Ink Supplier in India",
+      "title": "DTF Ink Supplier in India | FINESSE SUPPLIES",
+      "description": "DTF ink supplier in India. FINESSE SUPPLIES provides carefully sourced DTF printing inks to support vibrant prints and dependable DTF production.",
+      "image": "dtf-ink-supplier-india.svg",
+      "alt": "Illustration of DTF printing ink bottles from FINESSE SUPPLIES",
+      "partner": "",
+      "short": "DTF printing inks sourced from trusted suppliers to support vibrant prints and reliable production.",
+      "intro": [
+        "DTF printing uses colour inks together with white ink, which forms the base layer that helps designs show vividly on both dark and light garments. Ink quality has a direct effect on colour, detail and the reliability of everyday printing.",
+        "FINESSE SUPPLIES provides DTF inks sourced from trusted suppliers for businesses running <a href=\"/machinery/dtf-printers/\">DTF printers</a>. Contact our team for available colours, pack sizes and guidance on compatibility with your printer."
+      ],
+      "features": [
+        ["Carefully sourced", "DTF inks sourced from trusted suppliers to support consistent printing performance."],
+        ["Colour and white inks", "Ask our team about the colour and white ink options currently available."],
+        ["Compatibility guidance", "We help you check ink suitability for your DTF printer before you order."],
+        ["Part of a complete workflow", "Use alongside DTF film and DTF powder from FINESSE SUPPLIES."]
+      ],
+      "applications": ["DTF garment transfers", "Custom apparel printing", "Promotional apparel", "On-demand merchandise"],
+      "specs": [],
+      "models": [],
+      "related": ["dtf-film", "dtf-powder", "dtf-printers"]
+    },
+    {
+      "slug": "dtf-powder",
+      "name": "DTF Powder",
+      "group": "Supplies",
+      "h1": "DTF Powder Supplier in India",
+      "title": "DTF Powder Supplier in India | FINESSE SUPPLIES",
+      "description": "DTF powder supplier in India. FINESSE SUPPLIES provides carefully sourced hot-melt adhesive powder for DTF printing to support strong, consistent transfers.",
+      "image": "dtf-powder-supplier-india.svg",
+      "alt": "Illustration of a container of DTF hot-melt adhesive powder from FINESSE SUPPLIES",
+      "partner": "",
+      "short": "Hot-melt adhesive powder for DTF printing, sourced from trusted suppliers for dependable transfers.",
+      "intro": [
+        "DTF powder is a hot-melt adhesive applied to the printed film while the ink is still wet. Once cured, it bonds the printed design to the fabric during heat pressing, making it essential to how well a transfer adheres.",
+        "FINESSE SUPPLIES provides DTF powder sourced from trusted suppliers for businesses running <a href=\"/machinery/dtf-printers/\">DTF printers</a>. Contact our team for available types, pack sizes and current pricing."
+      ],
+      "features": [
+        ["Carefully sourced", "DTF powder sourced from trusted suppliers to support consistent transfers."],
+        ["Types on enquiry", "Our team shares the powder types and pack sizes currently available."],
+        ["Process guidance", "Advice on applying and curing powder as part of your DTF workflow."],
+        ["Part of a complete workflow", "Use alongside DTF film and DTF ink from FINESSE SUPPLIES."]
+      ],
+      "applications": ["DTF garment transfers", "Cotton, polyester and blended fabrics", "Promotional apparel", "Short-run and on-demand printing"],
+      "specs": [],
+      "models": [],
+      "related": ["dtf-film", "dtf-ink", "dtf-printers"]
+    }
+  ]
+}

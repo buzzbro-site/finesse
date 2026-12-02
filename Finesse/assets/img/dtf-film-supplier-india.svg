@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">DTF film roll illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c1d3f"/><stop offset=".5" stop-color="#22407a"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="240" cy="284" rx="180" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<path d="M210 196 L388 196 L428 270 L250 270 Z" fill="#f3e2b3" fill-opacity=".1"/>
+<path d="M260 218 h40 M266 232 h70 M272 246 h52" stroke-opacity=".5"/>
+<circle cx="358" cy="228" r="12" fill="#c9a45c" fill-opacity=".3"/>
+<path d="M96 70 H300 V196 H96" fill="url(#b)"/>
+<ellipse cx="300" cy="133" rx="20" ry="63" fill="#1d3567"/>
+<ellipse cx="300" cy="133" rx="8" ry="24" fill="#050d1e"/>
+<ellipse cx="96" cy="133" rx="20" ry="63" fill="#0c1d3f"/>
+<path d="M120 86 H280 M120 180 H280" stroke-opacity=".35"/>
+<path d="M300 196 L210 196" />
+</g></svg>

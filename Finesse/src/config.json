@@ -1,0 +1,17 @@
+{
+  "siteUrl": "https://www.example.com",
+  "brand": "FINESSE",
+  "legalName": "Traders International",
+  "phone": "",
+  "phoneDisplay": "",
+  "email": "",
+  "address": "",
+  "whatsapp": "",
+  "formEndpoint": "",
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "youtube": ""
+  }
+}

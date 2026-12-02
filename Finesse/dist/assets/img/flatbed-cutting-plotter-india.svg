@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t"><title id="t">Flatbed cutting plotter illustration</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3567"/><stop offset="1" stop-color="#0c1d3f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b3"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#9c7a3a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="240" cy="292" rx="205" ry="10" fill="#050d1e" stroke="none" opacity=".5"/>
+<path d="M48 206 H432 L396 132 H84 Z" fill="url(#b)"/>
+<path d="M48 206 v16 H432 v-16" fill="#0c1d3f"/>
+<path d="M70 222 v62 M410 222 v62 M56 284h28M396 284h28 M70 258 H410"/>
+<path d="M118 194 H354 L330 146 H138 Z" fill="#f3e2b3" fill-opacity=".07" stroke-opacity=".7"/>
+<path d="M170 164 h40 v22 h-40z M226 158 c18 0 26 10 26 18 s-8 16 -26 16" stroke-dasharray="4 4"/>
+<path d="M270 160 l12 24 l12 -24" stroke-dasharray="4 4"/>
+<path d="M98 114 H382 M98 114 L80 200 M382 114 L400 200" stroke-width="3"/>
+<rect x="266" y="100" width="40" height="36" rx="5" fill="url(#b)"/>
+<path d="M286 136 L282 156" stroke="#f3e2b3" stroke-width="2.5"/>
+<path d="M280 158 l4 -4 l2 6 z" fill="#f3e2b3"/>
+<rect x="388" y="146" width="34" height="24" rx="3"/>
+</g></svg>
